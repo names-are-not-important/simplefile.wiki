@@ -1,3 +1,3 @@
 ### Welcome!
 
-[GitHub](https://github.com/)
+[[Getting started]]
