@@ -13,7 +13,7 @@ Now you have a choice to make:
 <details><summary>Cool way</summary>   
       
 Looks nicer BUT you can only have ONE simplefile object path
-### [[cool way]]
+### [[better way]]
    </details>
 
 <details><summary>Better way</summary>   
